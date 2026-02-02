@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>hiển thị số nguyên tố</title>
+</head>
+<body>
+
+<script>
+    let nhap = +prompt("nhập n số nguyên tố vào đây: ");
+    let dem = 0;
+    let i = 2;
+    while (dem <= nhap) {
+        let check = true;
+        for (let j = 2; j < i; j++) {
+            if (i%j==0) {
+                check = false;
+                break;
+            }
+        }
+        if (check == true) {
+            dem++;
+            document.writeln(i + "<br>");
+        }
+        i++;
+    }
+
+
+
+
+
+
+
+</script>
+
+
+</body>
+</html>
